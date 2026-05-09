@@ -1,0 +1,11 @@
+dataset: pubmed
+model: lspe
+hidden_dim: 64
+num_layers: 2
+dropout: 0.5
+lr: 0.01
+weight_decay: 0.0005
+epochs: 300
+pe_dim: 8
+pe_mode: laplacian
+seed: 42
